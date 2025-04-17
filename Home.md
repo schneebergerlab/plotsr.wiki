@@ -1,4 +1,4 @@
 # Index
 
-1. [Gallery](Gallery.md)
+1. [[Gallery](Gallery.md)]
 
