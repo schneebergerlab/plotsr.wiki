@@ -4,10 +4,32 @@ Plotsr can generate different layouts of plots. Here, we showcase some of the mo
 1) Standard plot with all chromosomes, markers, and tracks.
 
 ```
-plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R1 -W 7 -H 10 -f 8 --cfg base.cfg --markers markers.bed
+# Horizontal
+plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R1.png -W 7 -H 10 -f 8 --cfg base.cfg --markers markers.bed
 ```
-![R1.png](R1.png)
-<img src="R1.png" width="200" height="300" alt="My Image">
+<img src="R1.png" width="200" height="300" alt="R1:standard plot">
+
+```
+# Vertical
+plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R2.png -W 7 -H 10 -f 8 --cfg base.cfg --markers markers.bed -v
+```
+<img src="R2.png" width="300" height="200" alt="R2:standard plot vertical">
+
+
+2) Subsetting chromosomes: plot only some of the chromosomes
+```
+# Horizontal
+plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R3 -W 7 -H 10 -f 8 --cfg base.cfg --chr Chr1 --chr Chr3 --chr Chr4 --markers markers.bed
+```
+<img src="R3.png" width="200" height="300" alt="R3: subsetting horizontal">
+
+```
+# Vertical
+plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R4 -W 7 -H 10 -f 8 --cfg base.cfg -v --markers markers.bed --chr Chr1 --chr Chr3 --chr Chr4
+```
+<img src="R4.png" width="300" height="200" alt="R4: subsetting vertical">
+
+
 
 	
 
