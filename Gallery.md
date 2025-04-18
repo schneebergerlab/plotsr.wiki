@@ -1,7 +1,7 @@
 
 Plotsr can generate different layouts of plots. Here, we showcase some of the most commonly used layouts. These examples use the files in the [example](https://github.com/schneebergerlab/plotsr/tree/master/example) folder.
 
-1) Standard plot with all chromosomes, markers, and tracks.
+### * Standard plot with all chromosomes, markers, and tracks.
 
 ```
 # Horizontal
@@ -16,7 +16,8 @@ plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_eris
 <img src="R2.png" width="300" height="200" alt="R2:standard plot vertical">
 
 
-2) Subsetting chromosomes: plot only some of the chromosomes
+
+### * Subsetting chromosomes: plot only some of the chromosomes
 ```
 # Horizontal
 plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R3 -W 7 -H 10 -f 8 --cfg base.cfg --chr Chr1 --chr Chr3 --chr Chr4 --markers markers.bed
@@ -28,6 +29,21 @@ plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_eris
 plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R4 -W 7 -H 10 -f 8 --cfg base.cfg -v --markers markers.bed --chr Chr1 --chr Chr3 --chr Chr4
 ```
 <img src="R4.png" width="300" height="200" alt="R4: subsetting vertical">
+
+
+### * Visualising a specific region
+```
+# Horizontal
+plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R5 -W 7 -H 10 -f 8 --cfg base.cfg --reg col-0:Chr3:6600000-10000000 --markers markers.bed
+```
+<img src="R5.png" width="200" height="300" alt="R5: zooming">
+
+```
+# Vertical
+plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R6 -W 7 -H 10 -f 8 --cfg base.cfg -v --markers markers.bed --reg col-0:Chr3:6600000-10000000
+```
+<img src="R6.png" width="300" height="200" alt="R6: zooming vertical">
+
 
 
 
