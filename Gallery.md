@@ -59,6 +59,6 @@ plotsr --itx --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cv
 <img src="R8.png" width="300" height="200" alt="R8: ITX vertical">
 
 
-
+Further customisations are also possible using the tags in the `genomes.txt`, `markers.bed`, and `tracks.txt` file. Additionally, plot level settings can be customised using the settings defined in the base.cfg file.
 
 
