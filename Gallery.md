@@ -7,6 +7,7 @@ Plotsr can generate different layouts of plots. Here, we showcase some of the mo
 plotsr --sr col_lersyri.filtered.out --sr ler_cvisyri.filtered.out --sr cvi_erisyri.filtered.out  --genomes genomes.txt --tracks tracks.txt -S 0.5 -o R1 -W 7 -H 10 -f 8 --cfg base.cfg --markers markers.bed
 ```
 ![R1.png](R1.png)
+<img src="R1.png" width="200" height="300" alt="My Image">
 
 	
 
